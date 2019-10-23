@@ -37,7 +37,7 @@ Sve ostale uloge mogu vršiti CRUD samo nad Markama automobila i Modelima automo
 ## ERA dijagram
 Baza podataka napravljena je u alatu Microsoft SQL Server Management Studio na localhost-u. Sastoji se od četiri tablice i nad svima je u aplikaciji implementirana CRUD funkcionalnost putem korisničkog sučelja.
 
-![ERA dijagram](ERAmodel(v1.0).png)
+![](https://github.com/mihstjepa/RegistarAutomobila/blob/master/ERAmodel(v1.0).png)
 
 
 ## Korištene tehnologije, alati i pristupi
